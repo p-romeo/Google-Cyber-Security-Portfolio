@@ -1,47 +1,71 @@
-# Paul Romeo — Cybersecurity and IT Systems
+<div align="center">
 
-I’m an IT and cybersecurity professional in New Jersey with a B.S. in Cybersecurity and Information Assurance from Western Governors University. I work as IT Systems and Security Manager at Belmont Leather Company, with experience in endpoint security, systems administration, networking, and technical support.
+<img src="./assets/banner.svg" alt="Paul Romeo — Cybersecurity and IT Systems. SSCP, CySA+, PenTest+, Security+." width="100%" />
 
-## Education
+**IT Systems & Security Manager · B.S. Cybersecurity & Information Assurance**
 
-**B.S. in Cybersecurity and Information Assurance**  
-Western Governors University — August 2026
+[LinkedIn](https://www.linkedin.com/in/paul-romeo/) · [GitHub](https://github.com/p-romeo) · [Google Cybersecurity credential](https://www.coursera.org/account/accomplishments/professional-cert/5T2N84H37QQH)
 
-## Certifications and credentials
+[Experience](#experience) · [Technical-stack](#technical-stack) · [Selected-work](#selected-work) · [Credentials](#credentials)
 
-- ISC2 Systems Security Certified Practitioner (SSCP)
-- CompTIA CySA+, PenTest+, Security+, Network+, A+, and Project+
-- ITIL 4 Foundation
-- LPI Linux Essentials
-- **Google Cybersecurity Professional Certificate — January 10, 2024**  
-  [Verify my certificate on Coursera](https://www.coursera.org/account/accomplishments/professional-cert/5T2N84H37QQH)
+</div>
 
-## Professional experience
+---
 
-### Belmont Leather Company — IT Systems and Security Manager
+## About
 
-At Belmont since January 2021, with earlier roles in digital operations and IT management.
+IT and cybersecurity professional based in New Jersey. My work spans endpoint security, security monitoring, incident investigation, network infrastructure, and systems administration. I earned my B.S. in Cybersecurity and Information Assurance from Western Governors University in August 2026.
 
-- Administer ESET EDR and ESET PROTECT Cloud, configure threat alerts, and review suspicious detections.
-- Install and maintain UniFi networking and UniFi Protect surveillance infrastructure.
-- Manage TrueNAS storage, SMB file shares, and Acronis Cloud Backup schedules.
-- Support Windows systems and troubleshoot infrastructure and endpoint issues.
-- Investigate suspicious security activity, preserve technical evidence, and document findings and remediation recommendations.
+## Selected work
 
-### Southern New Hampshire University — IT Help Desk Technician and Media Services Specialist
+| Focus | Work |
+| :--- | :--- |
+| **Endpoint security** | Administer ESET EDR and ESET PROTECT Cloud, configure threat alerts, and investigate suspicious detections. |
+| **Incident investigation** | Analyze suspicious activity, preserve technical evidence, and document findings and remediation recommendations. |
+| **Security monitoring lab** | Use Wazuh SIEM for centralized log review, alert triage, and false-positive investigation. |
+| **Infrastructure & resilience** | Maintain UniFi networking, UniFi Protect, Windows systems, TrueNAS, SMB shares, and Acronis Cloud Backup. |
+| **WGU cybersecurity capstone** | Designed a Wazuh SIEM and Cisco Duo MFA deployment plan for a simulated small business, including implementation, budget, timeline, compliance, and staffing. |
 
-September 2016–May 2018
+## Technical stack
 
-Provided Tier 1 hardware and software support, removed malware, installed security software, supported classroom technology, and helped troubleshoot network connectivity.
+| Domain | Tools & technologies |
+| :--- | :--- |
+| Detection & response | `ESET EDR` · `ESET PROTECT Cloud` · `Wazuh` |
+| Network infrastructure | `UniFi` · `UniFi Protect` |
+| Systems & storage | `Windows` · `TrueNAS` · `SMB` · `Acronis Cloud Backup` |
+| Scripting & analysis | `Linux` · `SQL` · `Python` (foundational) |
+| Academic design | `Cisco Duo MFA` · `Wazuh SIEM` |
 
-## Lab and academic work
+## Experience
 
-- **Wazuh lab:** Centralized log review, alert triage, and false-positive investigation.
-- **WGU cybersecurity capstone:** Designed a Wazuh SIEM and Cisco Duo MFA deployment plan for a simulated small company, covering implementation steps, budget, timeline, regulatory requirements, and staffing.
-- **Foundational coursework and practice:** Linux, SQL, and Python through cybersecurity coursework and independent learning.
+**Belmont Leather Company** · IT Systems and Security Manager  
+*January 2021–Present (company tenure; earlier roles in digital operations and IT management)*
 
-## Repository background
+- Endpoint security, threat detection, and incident investigation.
+- Network infrastructure, storage, backups, and Windows administration.
+- Technical evidence collection, documentation, and remediation recommendations.
 
-This repository was originally created from a [public coursework template](https://github.com/Newtales/Google-Cyber-Security-Portfolio). The inherited sample documents have been removed to focus on my own qualifications and experience.
+**Southern New Hampshire University** · IT Help Desk Technician & Media Services Specialist  
+*September 2016–May 2018*
 
-[GitHub](https://github.com/p-romeo) · [LinkedIn](https://www.linkedin.com/in/paul-romeo/)
+- Tier 1 hardware and software support, malware removal, and security software installation.
+- Classroom technology support and network connectivity troubleshooting.
+
+## Credentials
+
+| Issuer | Credentials |
+| :--- | :--- |
+| **ISC2** | **SSCP** — Systems Security Certified Practitioner |
+| **CompTIA** | **CySA+** · **PenTest+** · **Security+** · **Network+** · **A+** · **Project+** |
+| **PeopleCert** | ITIL 4 Foundation |
+| **Linux Professional Institute** | Linux Essentials |
+| **Google / Coursera** | [Google Cybersecurity Professional Certificate](https://www.coursera.org/account/accomplishments/professional-cert/5T2N84H37QQH) — January 10, 2024 |
+
+### Education
+
+**Western Governors University**  
+B.S. in Cybersecurity and Information Assurance · August 2026
+
+---
+
+<sub>Portfolio originally created from a public coursework template; inherited sample submissions have been removed. <a href="https://github.com/Newtales/Google-Cyber-Security-Portfolio">Original template</a> · <a href="./LICENSE.md">License</a></sub>
