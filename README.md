@@ -1,16 +1,12 @@
-<div align="center">
+# Paul Romeo
 
-<img src="./assets/banner.svg" alt="Paul Romeo — Cybersecurity and IT Systems. SSCP, CySA+, PenTest+, Security+." width="100%" />
+**Cybersecurity & IT Systems | SSCP · CySA+ · PenTest+ · Security+**
 
-**IT Systems & Security Manager · B.S. Cybersecurity & Information Assurance**
+IT Systems & Security Manager · B.S. Cybersecurity & Information Assurance
 
-[LinkedIn](https://www.linkedin.com/in/paul-romeo/) · [GitHub](https://github.com/p-romeo) · [Google Cybersecurity credential](https://www.coursera.org/account/accomplishments/professional-cert/5T2N84H37QQH)
+[LinkedIn](https://www.linkedin.com/in/paul-romeo/) · [GitHub](https://github.com/p-romeo) · [Verify Google Cybersecurity credential](https://www.coursera.org/account/accomplishments/professional-cert/5T2N84H37QQH)
 
-[Experience](#experience) · [Technical-stack](#technical-stack) · [Selected-work](#selected-work) · [Credentials](#credentials)
-
-</div>
-
----
+[Selected work](#selected-work) · [Technical stack](#technical-stack) · [Experience](#experience) · [Credentials](#credentials)
 
 ## About
 
