@@ -1,79 +1,47 @@
-# Paul Romeo - Google Cyber Security Portfolio
+# Paul Romeo — Cybersecurity and IT Systems
 
-Certificate:
-<img src="https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~ENRASN5P4CZQ/CERTIFICATE_LANDING_PAGE~ENRASN5P4CZQ.jpeg" alt="View certificate for Miguel Filiol de Raimond, Google Cybersecurity, offered through Coursera. Those who earn the Google Cybersecurity Certificate have completed eight courses, developed by Google, that include hands-on, practice-based assessments and are designed to prepare them for entry-level roles in cybersecurity. They are competent in beginner-level Python, Linux, SQL, Security Information and Event Management (SIEM) tools, and Intrusion Detection Systems (IDS). They know how to identify common cybersecurity risks, threats, and vulnerabilities, as well as the techniques to mitigate."/>
+I’m an IT and cybersecurity professional in New Jersey with a B.S. in Cybersecurity and Information Assurance from Western Governors University. I work as IT Systems and Security Manager at Belmont Leather Company, with experience in endpoint security, systems administration, networking, and technical support.
 
-Certificate for Miguel Filiol de Raimond, Google Cybersecurity, offered through Coursera. 
+## Education
 
-Those who earn the Google Cybersecurity Certificate have completed eight courses, developed by Google, that include hands-on, practice-based assessments and are designed to prepare them for entry-level roles in cybersecurity. 
+**B.S. in Cybersecurity and Information Assurance**  
+Western Governors University — August 2026
 
-They are competent in beginner-level Python, Linux, SQL, Security Information and Event Management (SIEM) tools, and Intrusion Detection Systems (IDS). They know how to identify common cybersecurity risks, threats, and vulnerabilities, as well as the techniques to mitigate.
+## Certifications and credentials
 
-***The focus of this Portfolio was to gather, improve and complete activies related to Cyber Security and presented in Google's Professional Cyber Security Specialization offered through Coursera.*** 
+- ISC2 Systems Security Certified Practitioner (SSCP)
+- CompTIA CySA+, PenTest+, Security+, Network+, A+, and Project+
+- ITIL 4 Foundation
+- LPI Linux Essentials
+- **Google Cybersecurity Professional Certificate — January 10, 2024**  
+  [Verify my certificate on Coursera](https://www.coursera.org/account/accomplishments/professional-cert/5T2N84H37QQH)
 
-This course covered topics such as:
+## Professional experience
 
-<li>Risk management</li>
-<li>Threat analysis</li>
-<li>Network security</li>
-<li>Incident response</li>
+### Belmont Leather Company — IT Systems and Security Manager
 
-<br>
+At Belmont since January 2021, with earlier roles in digital operations and IT management.
 
-It taught me new technical skills in:
+- Administer ESET EDR and ESET PROTECT Cloud, configure threat alerts, and review suspicious detections.
+- Install and maintain UniFi networking and UniFi Protect surveillance infrastructure.
+- Manage TrueNAS storage, SMB file shares, and Acronis Cloud Backup schedules.
+- Support Windows systems and troubleshoot infrastructure and endpoint issues.
+- Investigate suspicious security activity, preserve technical evidence, and document findings and remediation recommendations.
 
-<br>
+### Southern New Hampshire University — IT Help Desk Technician and Media Services Specialist
 
-<li>Network protocol analyzers (Wireshark and tcpdump)</li>
-<li>SIEM Tools (Chronicle and Splunk)</li>
-<li>IDS/IPS Tools</li>
-<li>Firewalls</li>
+September 2016–May 2018
 
-<br>
+Provided Tier 1 hardware and software support, removed malware, installed security software, supported classroom technology, and helped troubleshoot network connectivity.
 
-And I was able to brush up on a lot of fundamental information and develop even further in the following skills:
+## Lab and academic work
 
-<li>Python</li>
-<li>SQL</li>
-<li>Linux</li>
+- **Wazuh lab:** Centralized log review, alert triage, and false-positive investigation.
+- **WGU cybersecurity capstone:** Designed a Wazuh SIEM and Cisco Duo MFA deployment plan for a simulated small company, covering implementation steps, budget, timeline, regulatory requirements, and staffing.
+- **Foundational coursework and practice:** Linux, SQL, and Python through cybersecurity coursework and independent learning.
 
-<h2>Contents:</h2>
+## Repository background
 
-<br>
+This repository was originally created from a [public coursework template](https://github.com/Newtales/Google-Cyber-Security-Portfolio). The inherited sample documents have been removed to focus on my own qualifications and experience.
 
-Play It Safe: Manage Security Risks - ✔️
-  <li>Botium Toys Audit</li>
-  <li>Compliance Checklist</li>
-  <li>Controls Assesment Checklist/Priority</li>
-  <li>Stakeholders Memorandum</li>
-  
-<br>
-
-Connect and Protect: Networks and Network Security - ✔️
-  <li>Analyze Network Attacks</li>
-  <li>Analysis of Network Hardening</li>
-  <li>Analyze Network Layer Communications</li>
-  <li>Apply OS Hardening Techniques</li>
-  <li>NIST Incident Report Analysis</li>
-  
-<br>
-
-Tools of the Trade: Linux & SQL - ✔️
-  <li>Manage File Permissions Linux</li>
-  <li>Apply Filters to SQL Queries</li>
-  
-<br>
-
-Assets, Threats, and Vulnerabilities - ✔️
-  <li>Analyze a Vulnerable System for a Small Business</li>
-
-<br>
-
-Sound the Alarm: Detection and Response - ✔️
-<li>Document Incident Handler's Journal (with template)</li>
-<li>Finalize Incident Handler's Journal</li>
-
-<br>
-
-Automate Cybersecurity Tasks with Python - ✔️
-<li>Update Files through a Python Algorithm</li>
+[GitHub](https://github.com/p-romeo) · [LinkedIn](https://www.linkedin.com/in/paul-romeo/)
